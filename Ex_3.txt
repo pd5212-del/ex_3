@@ -1,0 +1,27 @@
+  130  touch notatki.txt
+  131  cp notatki.txt /katalog3
+  132  cp notatki.txt /test_katalog/katalog3
+  133  pwd
+  134  cp notatki.txt /home/kacper/test_katalog/katalog3
+  135  cd /test_katalog/katalog3
+  136  cd test_katalog
+  137  cd katalog3
+  138  mv notatki.txt notatki_kopia.txt
+  139  cd ..
+  140  mv notatki.txt /test_katalog/katalog3
+  141  mv notatki.txt /home/kacper/test_katalog/katalog3
+  142  ls -alh katalog3
+  143  ls -alh test_katalog/katalog3
+  144  mv notatki.txt zapiski.txt
+  145  cd test_katalog/katalog3
+  146  mv notatki.txt zapiski.txt
+  147  ls -t
+  148  ls -alht
+  149  history
+  150  cd ..
+  151  history
+  152  history | sed -n '130,$p; > ex_3
+  153  history | sed -n '130,$p; > ex_3.txt
+
+  154  [200~history | sed -n '130,$p; > ex_3
+  155  history | sed -n '130,$p' > ex_3
